@@ -1,0 +1,39 @@
+.wrap {
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.5);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.table_wrap {
+  max-height: 70vh;
+  overflow-y: auto;
+  border: 1px solid white;
+  padding: 20px 5px;
+}
+
+.close_btn {
+  border: white 1px solid;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.data_table {
+  text-align: center;
+  padding: 10px 20px;
+  border-bottom: 1px solid white;
+}
+
+.header_wrap {
+  margin-bottom: 20px;
+}
+
+.header_table {
+  border: white solid 1px;
+  padding: 10px 20px;
+}

@@ -1,0 +1,27 @@
+.btn {
+  border: 1px solid white;
+  padding: 10px 20px;
+  cursor: pointer;
+  margin-left: 20px;
+}
+
+.selector {
+  border: solid white 1px;
+  padding: 10px 20px;
+  margin-left: 50px;
+  cursor: pointer;
+}
+
+.option {
+  background-color: black;
+  border: solid white 1px;
+  color: white;
+}
+
+.selector_wrap {
+  display: flex;
+  border: solid 1px white;
+  padding: 30px 20px;
+  width: 30%;
+  margin-bottom: 20px;
+}

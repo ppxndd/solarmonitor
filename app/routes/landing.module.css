@@ -1,0 +1,13 @@
+.link_button {
+  border: solid white 1px;
+  padding: 10px 20px;
+  margin: 20px;
+  background-color: black;
+  transition: 0.2s background-color;
+  cursor: pointer;
+}
+
+.link_button:hover {
+  background-color: white;
+  color: black;
+}
